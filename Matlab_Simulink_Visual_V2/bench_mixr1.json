@@ -16,5 +16,7 @@
   "min_band_mm": 2,
   "max_run_s": 1800,
   "pump_on_counts": 167,
-  "valve_on_counts": 192
+  "valve_on_counts": 192,
+  "pump_flow_max_Lph": 663.1,
+  "pump_flow_ref_V": 12
 }

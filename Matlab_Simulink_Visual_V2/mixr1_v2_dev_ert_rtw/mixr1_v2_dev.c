@@ -7,9 +7,9 @@
  *
  * Code generation for model "mixr1_v2_dev".
  *
- * Model version              : 1.49
+ * Model version              : 1.50
  * Simulink Coder version : 26.1 (R2026a) 20-Nov-2025
- * C source code generated on : Tue Nov 17 03:22:17 2026
+ * C source code generated on : Tue Nov 17 14:28:04 2026
  *
  * Target selection: ert.tlc
  * Embedded hardware selection: ARM Compatible->ARM Cortex-A (64-bit)
@@ -27,16 +27,16 @@
 #include <math.h>
 
 /* Exported block parameters */
-real_T student_band = 6.9365079365079367;/* Variable: student_band
-                                          * Referenced by: '<S2>/band'
-                                          */
-real_T student_mode = 2.0;             /* Variable: student_mode
+real_T student_band = 5.0;             /* Variable: student_band
+                                        * Referenced by: '<S2>/band'
+                                        */
+real_T student_mode = 3.0;             /* Variable: student_mode
                                         * Referenced by: '<S2>/mode'
                                         */
-real_T student_pumpV = 6.8264290945870538;/* Variable: student_pumpV
-                                           * Referenced by: '<S2>/pumpV'
-                                           */
-real_T student_sp = 99.809524293929812;/* Variable: student_sp
+real_T student_pumpV = 9.0;            /* Variable: student_pumpV
+                                        * Referenced by: '<S2>/pumpV'
+                                        */
+real_T student_sp = 100.0;             /* Variable: student_sp
                                         * Referenced by: '<S2>/setpoint'
                                         */
 

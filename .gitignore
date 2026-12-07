@@ -1,9 +1,17 @@
-.mat
-.csv
+# Build output (PyInstaller)
+dist/
+build/
+*.spec
+
+# Data files
+*.mat
+*.csv
+
+# Simulink / MATLAB
 *slprj
 *water_level_model_ert_rtw
-
 *.autosave
 *.elf
 *.slxc
+
 settings.json
